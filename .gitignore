@@ -1,0 +1,32 @@
+# CMake and IDE outputs
+/build*/
+/cmake-build-*/
+/out/
+/CMakeCache.txt
+/CMakeFiles/
+/CMakeUserPresets.json
+/CTestTestfile.cmake
+/DartConfiguration.tcl
+/Testing/
+/cmake_install.cmake
+/compile_commands.json
+/build.ninja
+/.ninja_deps
+/.ninja_log
+/.vs/
+*.exe
+*.obj
+*.pdb
+
+# Local Python runtimes and caches
+/.venv*/
+/venv*/
+/python-bootstrap/
+__pycache__/
+*.py[cod]
+
+# Local reports and environment settings
+/benchmarks/scratch/
+/.env
+/.env.*
+!/.env.example

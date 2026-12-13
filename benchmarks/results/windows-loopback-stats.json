@@ -1,0 +1,2076 @@
+{
+  "schema_version": 1,
+  "protocol": "Q1",
+  "started_utc": "2026-12-12T20:44:52.042188+00:00",
+  "invocation": [
+    "D:\\tcp\\build\\python-bootstrap\\runtime\\python.exe",
+    "benchmarks/run.py",
+    "--server",
+    "build-release/queue_server.exe",
+    "--host",
+    "127.0.0.1",
+    "--workers",
+    "4",
+    "--pending-capacity",
+    "2",
+    "--task-capacity",
+    "256",
+    "--server-timeout-ms",
+    "5000",
+    "--timeout-ms",
+    "500",
+    "--clients",
+    "2",
+    "4",
+    "12",
+    "--mode",
+    "persistent",
+    "churn",
+    "--operation",
+    "stats",
+    "--operations-per-client",
+    "800",
+    "--warmup-seconds",
+    "0.3",
+    "--repeats",
+    "2",
+    "--output",
+    "benchmarks/results/windows-loopback-stats.json"
+  ],
+  "environment": {
+    "platform": "Windows-10-10.0.22631-SP0",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+    "logical_cpu_count": 16,
+    "python": "3.11.9",
+    "clock": "time.perf_counter_ns",
+    "clock_implementation": "QueryPerformanceCounter()",
+    "clock_resolution_seconds": 1e-07
+  },
+  "server_sha256": "ea09d9dc12feae0dcc6b711b4020e633ea2e6d3a77433f6dc360261f56d36119",
+  "configuration": {
+    "host": "127.0.0.1",
+    "workers": 4,
+    "pending_capacity": 2,
+    "task_capacity": 256,
+    "server_timeout_ms": 5000,
+    "client_timeout_ms": 500,
+    "client_counts": [
+      2,
+      4,
+      12
+    ],
+    "modes": [
+      "persistent",
+      "churn"
+    ],
+    "operation": "stats",
+    "payload_bytes": 64,
+    "operations_per_client": 800,
+    "warmup_seconds": 0.3,
+    "repeats": 2
+  },
+  "cases": [
+    {
+      "mode": "persistent",
+      "clients": 2,
+      "initial_admission": {
+        "duration_seconds": 0.0019565,
+        "planned_operations": null,
+        "attempted_operations": 0,
+        "sent_operations": 0,
+        "skipped_operations": null,
+        "completed_operations": 0,
+        "successful_operations": 0,
+        "completed_operations_per_second": 0.0,
+        "successful_operations_per_second": 0.0,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 2,
+          "BUSY": 0,
+          "STATS": 0,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 2,
+            "overflow_samples": 0,
+            "median_ms": 1.696715,
+            "p95_ms": 1.873308,
+            "p99_ms": 1.873308
+          },
+          "completed_operations": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "successful_operations": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          }
+        },
+        "connection_attempts": 2
+      },
+      "warmup": {
+        "duration_seconds": 0.3000874,
+        "planned_operations": null,
+        "attempted_operations": 5083,
+        "sent_operations": 5083,
+        "skipped_operations": null,
+        "completed_operations": 5083,
+        "successful_operations": 5083,
+        "completed_operations_per_second": 16938.39861320402,
+        "successful_operations_per_second": 16938.39861320402,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 0,
+          "BUSY": 0,
+          "STATS": 5083,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "completed_operations": {
+            "samples": 5083,
+            "overflow_samples": 0,
+            "median_ms": 0.104013,
+            "p95_ms": 0.181069,
+            "p99_ms": 0.22513
+          },
+          "successful_operations": {
+            "samples": 5083,
+            "overflow_samples": 0,
+            "median_ms": 0.104013,
+            "p95_ms": 0.181069,
+            "p99_ms": 0.22513
+          }
+        }
+      },
+      "measurement": {
+        "duration_seconds": 0.0872585,
+        "planned_operations": 1600,
+        "attempted_operations": 1600,
+        "sent_operations": 1600,
+        "skipped_operations": 0,
+        "completed_operations": 1600,
+        "successful_operations": 1600,
+        "completed_operations_per_second": 18336.322535913405,
+        "successful_operations_per_second": 18336.322535913405,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 0,
+          "BUSY": 0,
+          "STATS": 1600,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "completed_operations": {
+            "samples": 1600,
+            "overflow_samples": 0,
+            "median_ms": 0.09421,
+            "p95_ms": 0.177519,
+            "p99_ms": 0.22513
+          },
+          "successful_operations": {
+            "samples": 1600,
+            "overflow_samples": 0,
+            "median_ms": 0.09421,
+            "p95_ms": 0.177519,
+            "p99_ms": 0.22513
+          }
+        }
+      },
+      "repetition": 1,
+      "server": {
+        "command": [
+          "D:\\tcp\\build-release\\queue_server.exe",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "0",
+          "--workers",
+          "4",
+          "--pending-capacity",
+          "2",
+          "--task-capacity",
+          "256",
+          "--timeout-ms",
+          "5000"
+        ],
+        "port": 26959,
+        "exit_code": 0,
+        "shutdown": "requested",
+        "stderr_tail": [
+          "INFO listening port=26959 host=127.0.0.1 workers=4 pending_capacity=2 task_capacity=256 timeout_ms=5000",
+          "INFO stopped busy_rejections=0 busy_write_failures=0 accept_resource_retries=0 accept_setup_failures=0 framing_errors=0 read_timeouts=0 io_failures=0 worker_errors=0"
+        ]
+      },
+      "total_duration_seconds": 0.4514489
+    },
+    {
+      "mode": "persistent",
+      "clients": 4,
+      "initial_admission": {
+        "duration_seconds": 0.0011668,
+        "planned_operations": null,
+        "attempted_operations": 0,
+        "sent_operations": 0,
+        "skipped_operations": null,
+        "completed_operations": 0,
+        "successful_operations": 0,
+        "completed_operations_per_second": 0.0,
+        "successful_operations_per_second": 0.0,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 4,
+          "BUSY": 0,
+          "STATS": 0,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 4,
+            "overflow_samples": 0,
+            "median_ms": 0.768439,
+            "p95_ms": 0.97456,
+            "p99_ms": 0.97456
+          },
+          "completed_operations": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "successful_operations": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          }
+        },
+        "connection_attempts": 4
+      },
+      "warmup": {
+        "duration_seconds": 0.3001996,
+        "planned_operations": null,
+        "attempted_operations": 5676,
+        "sent_operations": 5676,
+        "skipped_operations": null,
+        "completed_operations": 5676,
+        "successful_operations": 5676,
+        "completed_operations_per_second": 18907.42026305165,
+        "successful_operations_per_second": 18907.42026305165,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 0,
+          "BUSY": 0,
+          "STATS": 5676,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "completed_operations": {
+            "samples": 5676,
+            "overflow_samples": 0,
+            "median_ms": 0.195993,
+            "p95_ms": 0.334519,
+            "p99_ms": 0.432728
+          },
+          "successful_operations": {
+            "samples": 5676,
+            "overflow_samples": 0,
+            "median_ms": 0.195993,
+            "p95_ms": 0.334519,
+            "p99_ms": 0.432728
+          }
+        }
+      },
+      "measurement": {
+        "duration_seconds": 0.1729486,
+        "planned_operations": 3200,
+        "attempted_operations": 3200,
+        "sent_operations": 3200,
+        "skipped_operations": 0,
+        "completed_operations": 3200,
+        "successful_operations": 3200,
+        "completed_operations_per_second": 18502.60713298633,
+        "successful_operations_per_second": 18502.60713298633,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 0,
+          "BUSY": 0,
+          "STATS": 3200,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "completed_operations": {
+            "samples": 3200,
+            "overflow_samples": 0,
+            "median_ms": 0.199912,
+            "p95_ms": 0.341209,
+            "p99_ms": 0.432728
+          },
+          "successful_operations": {
+            "samples": 3200,
+            "overflow_samples": 0,
+            "median_ms": 0.199912,
+            "p95_ms": 0.341209,
+            "p99_ms": 0.432728
+          }
+        }
+      },
+      "repetition": 1,
+      "server": {
+        "command": [
+          "D:\\tcp\\build-release\\queue_server.exe",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "0",
+          "--workers",
+          "4",
+          "--pending-capacity",
+          "2",
+          "--task-capacity",
+          "256",
+          "--timeout-ms",
+          "5000"
+        ],
+        "port": 26962,
+        "exit_code": 0,
+        "shutdown": "requested",
+        "stderr_tail": [
+          "INFO listening port=26962 host=127.0.0.1 workers=4 pending_capacity=2 task_capacity=256 timeout_ms=5000",
+          "INFO stopped busy_rejections=0 busy_write_failures=0 accept_resource_retries=0 accept_setup_failures=0 framing_errors=0 read_timeouts=0 io_failures=0 worker_errors=0"
+        ]
+      },
+      "total_duration_seconds": 0.5620207
+    },
+    {
+      "mode": "persistent",
+      "clients": 12,
+      "initial_admission": {
+        "duration_seconds": 0.5151168,
+        "planned_operations": null,
+        "attempted_operations": 0,
+        "sent_operations": 0,
+        "skipped_operations": null,
+        "completed_operations": 0,
+        "successful_operations": 0,
+        "completed_operations_per_second": 0.0,
+        "successful_operations_per_second": 0.0,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 4,
+          "BUSY": 6,
+          "STATS": 0,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 2,
+        "timeouts_by_stage": {
+          "admission_read": 2
+        },
+        "latency": {
+          "admission_responses": {
+            "samples": 10,
+            "overflow_samples": 0,
+            "median_ms": 1.164685,
+            "p95_ms": 2.068281,
+            "p99_ms": 2.068281
+          },
+          "completed_operations": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "successful_operations": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          }
+        },
+        "connection_attempts": 12
+      },
+      "warmup": {
+        "duration_seconds": 0.3002372,
+        "planned_operations": null,
+        "attempted_operations": 5595,
+        "sent_operations": 5595,
+        "skipped_operations": null,
+        "completed_operations": 5595,
+        "successful_operations": 5595,
+        "completed_operations_per_second": 18635.26571657343,
+        "successful_operations_per_second": 18635.26571657343,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 0,
+          "BUSY": 0,
+          "STATS": 5595,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "completed_operations": {
+            "samples": 5595,
+            "overflow_samples": 0,
+            "median_ms": 0.195993,
+            "p95_ms": 0.341209,
+            "p99_ms": 0.432728
+          },
+          "successful_operations": {
+            "samples": 5595,
+            "overflow_samples": 0,
+            "median_ms": 0.195993,
+            "p95_ms": 0.341209,
+            "p99_ms": 0.432728
+          }
+        }
+      },
+      "measurement": {
+        "duration_seconds": 0.1742681,
+        "planned_operations": 9600,
+        "attempted_operations": 3200,
+        "sent_operations": 3200,
+        "skipped_operations": 6400,
+        "completed_operations": 3200,
+        "successful_operations": 3200,
+        "completed_operations_per_second": 18362.511555471137,
+        "successful_operations_per_second": 18362.511555471137,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 0,
+          "BUSY": 0,
+          "STATS": 3200,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "completed_operations": {
+            "samples": 3200,
+            "overflow_samples": 0,
+            "median_ms": 0.195993,
+            "p95_ms": 0.348033,
+            "p99_ms": 0.432728
+          },
+          "successful_operations": {
+            "samples": 3200,
+            "overflow_samples": 0,
+            "median_ms": 0.195993,
+            "p95_ms": 0.348033,
+            "p99_ms": 0.432728
+          }
+        }
+      },
+      "repetition": 1,
+      "server": {
+        "command": [
+          "D:\\tcp\\build-release\\queue_server.exe",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "0",
+          "--workers",
+          "4",
+          "--pending-capacity",
+          "2",
+          "--task-capacity",
+          "256",
+          "--timeout-ms",
+          "5000"
+        ],
+        "port": 26967,
+        "exit_code": 0,
+        "shutdown": "requested",
+        "stderr_tail": [
+          "INFO listening port=26967 host=127.0.0.1 workers=4 pending_capacity=2 task_capacity=256 timeout_ms=5000",
+          "INFO stopped busy_rejections=6 busy_write_failures=0 accept_resource_retries=0 accept_setup_failures=0 framing_errors=0 read_timeouts=0 io_failures=2 worker_errors=0"
+        ]
+      },
+      "total_duration_seconds": 1.1252851
+    },
+    {
+      "mode": "churn",
+      "clients": 2,
+      "initial_admission": null,
+      "warmup": {
+        "duration_seconds": 0.3145568,
+        "planned_operations": null,
+        "attempted_operations": 82,
+        "sent_operations": 82,
+        "skipped_operations": null,
+        "completed_operations": 82,
+        "successful_operations": 82,
+        "completed_operations_per_second": 260.6842389037528,
+        "successful_operations_per_second": 260.6842389037528,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 82,
+          "BUSY": 0,
+          "STATS": 82,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 82,
+            "overflow_samples": 0,
+            "median_ms": 0.91835,
+            "p95_ms": 15.589155,
+            "p99_ms": 18.630479
+          },
+          "completed_operations": {
+            "samples": 82,
+            "overflow_samples": 0,
+            "median_ms": 1.09751,
+            "p95_ms": 15.900938,
+            "p99_ms": 19.003088
+          },
+          "successful_operations": {
+            "samples": 82,
+            "overflow_samples": 0,
+            "median_ms": 1.09751,
+            "p95_ms": 15.900938,
+            "p99_ms": 19.003088
+          }
+        }
+      },
+      "measurement": {
+        "duration_seconds": 7.7964642,
+        "planned_operations": 1600,
+        "attempted_operations": 1600,
+        "sent_operations": 1600,
+        "skipped_operations": 0,
+        "completed_operations": 1600,
+        "successful_operations": 1600,
+        "completed_operations_per_second": 205.2212334919719,
+        "successful_operations_per_second": 205.2212334919719,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 1600,
+          "BUSY": 0,
+          "STATS": 1600,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 1600,
+            "overflow_samples": 0,
+            "median_ms": 13.842726,
+            "p95_ms": 15.900938,
+            "p99_ms": 28.237578
+          },
+          "completed_operations": {
+            "samples": 1600,
+            "overflow_samples": 0,
+            "median_ms": 14.11958,
+            "p95_ms": 16.218956,
+            "p99_ms": 28.802329
+          },
+          "successful_operations": {
+            "samples": 1600,
+            "overflow_samples": 0,
+            "median_ms": 14.11958,
+            "p95_ms": 16.218956,
+            "p99_ms": 28.802329
+          }
+        }
+      },
+      "repetition": 1,
+      "server": {
+        "command": [
+          "D:\\tcp\\build-release\\queue_server.exe",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "0",
+          "--workers",
+          "4",
+          "--pending-capacity",
+          "2",
+          "--task-capacity",
+          "256",
+          "--timeout-ms",
+          "5000"
+        ],
+        "port": 26980,
+        "exit_code": 0,
+        "shutdown": "requested",
+        "stderr_tail": [
+          "INFO listening port=26980 host=127.0.0.1 workers=4 pending_capacity=2 task_capacity=256 timeout_ms=5000",
+          "INFO stopped busy_rejections=0 busy_write_failures=0 accept_resource_retries=0 accept_setup_failures=0 framing_errors=0 read_timeouts=0 io_failures=0 worker_errors=0"
+        ]
+      },
+      "total_duration_seconds": 8.2174973
+    },
+    {
+      "mode": "churn",
+      "clients": 4,
+      "initial_admission": null,
+      "warmup": {
+        "duration_seconds": 0.3145506,
+        "planned_operations": null,
+        "attempted_operations": 246,
+        "sent_operations": 246,
+        "skipped_operations": null,
+        "completed_operations": 246,
+        "successful_operations": 246,
+        "completed_operations_per_second": 782.0681314866351,
+        "successful_operations_per_second": 782.0681314866351,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 246,
+          "BUSY": 0,
+          "STATS": 246,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 246,
+            "overflow_samples": 0,
+            "median_ms": 0.882691,
+            "p95_ms": 15.589155,
+            "p99_ms": 26.087158
+          },
+          "completed_operations": {
+            "samples": 246,
+            "overflow_samples": 0,
+            "median_ms": 1.11946,
+            "p95_ms": 15.900938,
+            "p99_ms": 26.608901
+          },
+          "successful_operations": {
+            "samples": 246,
+            "overflow_samples": 0,
+            "median_ms": 1.11946,
+            "p95_ms": 15.900938,
+            "p99_ms": 26.608901
+          }
+        }
+      },
+      "measurement": {
+        "duration_seconds": 6.4084457,
+        "planned_operations": 3200,
+        "attempted_operations": 3200,
+        "sent_operations": 3200,
+        "skipped_operations": 0,
+        "completed_operations": 3200,
+        "successful_operations": 3200,
+        "completed_operations_per_second": 499.3410492656589,
+        "successful_operations_per_second": 499.3410492656589,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 3200,
+          "BUSY": 0,
+          "STATS": 3200,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 3200,
+            "overflow_samples": 0,
+            "median_ms": 1.696715,
+            "p95_ms": 16.218956,
+            "p99_ms": 26.087158
+          },
+          "completed_operations": {
+            "samples": 3200,
+            "overflow_samples": 0,
+            "median_ms": 1.910774,
+            "p95_ms": 16.874201,
+            "p99_ms": 26.608901
+          },
+          "successful_operations": {
+            "samples": 3200,
+            "overflow_samples": 0,
+            "median_ms": 1.910774,
+            "p95_ms": 16.874201,
+            "p99_ms": 26.608901
+          }
+        }
+      },
+      "repetition": 1,
+      "server": {
+        "command": [
+          "D:\\tcp\\build-release\\queue_server.exe",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "0",
+          "--workers",
+          "4",
+          "--pending-capacity",
+          "2",
+          "--task-capacity",
+          "256",
+          "--timeout-ms",
+          "5000"
+        ],
+        "port": 49087,
+        "exit_code": 0,
+        "shutdown": "requested",
+        "stderr_tail": [
+          "INFO listening port=49087 host=127.0.0.1 workers=4 pending_capacity=2 task_capacity=256 timeout_ms=5000",
+          "INFO stopped busy_rejections=0 busy_write_failures=0 accept_resource_retries=0 accept_setup_failures=0 framing_errors=0 read_timeouts=0 io_failures=0 worker_errors=0"
+        ]
+      },
+      "total_duration_seconds": 6.8362349
+    },
+    {
+      "mode": "churn",
+      "clients": 12,
+      "initial_admission": null,
+      "warmup": {
+        "duration_seconds": 0.3259939,
+        "planned_operations": null,
+        "attempted_operations": 285,
+        "sent_operations": 176,
+        "skipped_operations": null,
+        "completed_operations": 176,
+        "successful_operations": 176,
+        "completed_operations_per_second": 539.8874028010954,
+        "successful_operations_per_second": 539.8874028010954,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 176,
+          "BUSY": 109,
+          "STATS": 176,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 285,
+            "overflow_samples": 0,
+            "median_ms": 7.642177,
+            "p95_ms": 26.608901,
+            "p99_ms": 29.378375
+          },
+          "completed_operations": {
+            "samples": 176,
+            "overflow_samples": 0,
+            "median_ms": 8.778455,
+            "p95_ms": 27.6839,
+            "p99_ms": 31.176565
+          },
+          "successful_operations": {
+            "samples": 176,
+            "overflow_samples": 0,
+            "median_ms": 8.778455,
+            "p95_ms": 27.6839,
+            "p99_ms": 31.176565
+          }
+        }
+      },
+      "measurement": {
+        "duration_seconds": 15.1361853,
+        "planned_operations": 9600,
+        "attempted_operations": 9600,
+        "sent_operations": 6779,
+        "skipped_operations": 0,
+        "completed_operations": 6779,
+        "successful_operations": 6779,
+        "completed_operations_per_second": 447.86713862441945,
+        "successful_operations_per_second": 447.86713862441945,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 6779,
+          "BUSY": 2821,
+          "STATS": 6779,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 9600,
+            "overflow_samples": 0,
+            "median_ms": 12.788541,
+            "p95_ms": 29.378375,
+            "p99_ms": 34.421444
+          },
+          "completed_operations": {
+            "samples": 6779,
+            "overflow_samples": 0,
+            "median_ms": 13.842726,
+            "p95_ms": 30.56526,
+            "p99_ms": 35.109872
+          },
+          "successful_operations": {
+            "samples": 6779,
+            "overflow_samples": 0,
+            "median_ms": 13.842726,
+            "p95_ms": 30.56526,
+            "p99_ms": 35.109872
+          }
+        }
+      },
+      "repetition": 1,
+      "server": {
+        "command": [
+          "D:\\tcp\\build-release\\queue_server.exe",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "0",
+          "--workers",
+          "4",
+          "--pending-capacity",
+          "2",
+          "--task-capacity",
+          "256",
+          "--timeout-ms",
+          "5000"
+        ],
+        "port": 52859,
+        "exit_code": 0,
+        "shutdown": "requested",
+        "stderr_tail": [
+          "INFO listening port=52859 host=127.0.0.1 workers=4 pending_capacity=2 task_capacity=256 timeout_ms=5000",
+          "INFO stopped busy_rejections=2930 busy_write_failures=0 accept_resource_retries=0 accept_setup_failures=0 framing_errors=0 read_timeouts=0 io_failures=0 worker_errors=0"
+        ]
+      },
+      "total_duration_seconds": 15.5920728
+    },
+    {
+      "mode": "persistent",
+      "clients": 2,
+      "initial_admission": {
+        "duration_seconds": 0.0159073,
+        "planned_operations": null,
+        "attempted_operations": 0,
+        "sent_operations": 0,
+        "skipped_operations": null,
+        "completed_operations": 0,
+        "successful_operations": 0,
+        "completed_operations_per_second": 0.0,
+        "successful_operations_per_second": 0.0,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 2,
+          "BUSY": 0,
+          "STATS": 0,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 2,
+            "overflow_samples": 0,
+            "median_ms": 15.900938,
+            "p95_ms": 15.900938,
+            "p99_ms": 15.900938
+          },
+          "completed_operations": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "successful_operations": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          }
+        },
+        "connection_attempts": 2
+      },
+      "warmup": {
+        "duration_seconds": 0.3038716,
+        "planned_operations": null,
+        "attempted_operations": 4705,
+        "sent_operations": 4705,
+        "skipped_operations": null,
+        "completed_operations": 4705,
+        "successful_operations": 4705,
+        "completed_operations_per_second": 15483.513431330864,
+        "successful_operations_per_second": 15483.513431330864,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 0,
+          "BUSY": 0,
+          "STATS": 4705,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "completed_operations": {
+            "samples": 4705,
+            "overflow_samples": 0,
+            "median_ms": 0.098015,
+            "p95_ms": 0.174039,
+            "p99_ms": 0.22513
+          },
+          "successful_operations": {
+            "samples": 4705,
+            "overflow_samples": 0,
+            "median_ms": 0.098015,
+            "p95_ms": 0.174039,
+            "p99_ms": 0.22513
+          }
+        }
+      },
+      "measurement": {
+        "duration_seconds": 0.098526,
+        "planned_operations": 1600,
+        "attempted_operations": 1600,
+        "sent_operations": 1600,
+        "skipped_operations": 0,
+        "completed_operations": 1600,
+        "successful_operations": 1600,
+        "completed_operations_per_second": 16239.368288573574,
+        "successful_operations_per_second": 16239.368288573574,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 0,
+          "BUSY": 0,
+          "STATS": 1600,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "completed_operations": {
+            "samples": 1600,
+            "overflow_samples": 0,
+            "median_ms": 0.101974,
+            "p95_ms": 0.19215,
+            "p99_ms": 0.269047
+          },
+          "successful_operations": {
+            "samples": 1600,
+            "overflow_samples": 0,
+            "median_ms": 0.101974,
+            "p95_ms": 0.19215,
+            "p99_ms": 0.269047
+          }
+        }
+      },
+      "repetition": 2,
+      "server": {
+        "command": [
+          "D:\\tcp\\build-release\\queue_server.exe",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "0",
+          "--workers",
+          "4",
+          "--pending-capacity",
+          "2",
+          "--task-capacity",
+          "256",
+          "--timeout-ms",
+          "5000"
+        ],
+        "port": 62751,
+        "exit_code": 0,
+        "shutdown": "requested",
+        "stderr_tail": [
+          "INFO listening port=62751 host=127.0.0.1 workers=4 pending_capacity=2 task_capacity=256 timeout_ms=5000",
+          "INFO stopped busy_rejections=0 busy_write_failures=0 accept_resource_retries=0 accept_setup_failures=0 framing_errors=0 read_timeouts=0 io_failures=0 worker_errors=0"
+        ]
+      },
+      "total_duration_seconds": 0.6948563
+    },
+    {
+      "mode": "persistent",
+      "clients": 4,
+      "initial_admission": {
+        "duration_seconds": 0.0303384,
+        "planned_operations": null,
+        "attempted_operations": 0,
+        "sent_operations": 0,
+        "skipped_operations": null,
+        "completed_operations": 0,
+        "successful_operations": 0,
+        "completed_operations_per_second": 0.0,
+        "successful_operations_per_second": 0.0,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 4,
+          "BUSY": 0,
+          "STATS": 0,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 4,
+            "overflow_samples": 0,
+            "median_ms": 7.642177,
+            "p95_ms": 30.56526,
+            "p99_ms": 30.56526
+          },
+          "completed_operations": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "successful_operations": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          }
+        },
+        "connection_attempts": 4
+      },
+      "warmup": {
+        "duration_seconds": 0.300306,
+        "planned_operations": null,
+        "attempted_operations": 5592,
+        "sent_operations": 5592,
+        "skipped_operations": null,
+        "completed_operations": 5592,
+        "successful_operations": 5592,
+        "completed_operations_per_second": 18621.00657329524,
+        "successful_operations_per_second": 18621.00657329524,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 0,
+          "BUSY": 0,
+          "STATS": 5592,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "completed_operations": {
+            "samples": 5592,
+            "overflow_samples": 0,
+            "median_ms": 0.195993,
+            "p95_ms": 0.354993,
+            "p99_ms": 0.459213
+          },
+          "successful_operations": {
+            "samples": 5592,
+            "overflow_samples": 0,
+            "median_ms": 0.195993,
+            "p95_ms": 0.354993,
+            "p99_ms": 0.459213
+          }
+        }
+      },
+      "measurement": {
+        "duration_seconds": 0.1731443,
+        "planned_operations": 3200,
+        "attempted_operations": 3200,
+        "sent_operations": 3200,
+        "skipped_operations": 0,
+        "completed_operations": 3200,
+        "successful_operations": 3200,
+        "completed_operations_per_second": 18481.694170700393,
+        "successful_operations_per_second": 18481.694170700393,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 0,
+          "BUSY": 0,
+          "STATS": 3200,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "completed_operations": {
+            "samples": 3200,
+            "overflow_samples": 0,
+            "median_ms": 0.195993,
+            "p95_ms": 0.348033,
+            "p99_ms": 0.459213
+          },
+          "successful_operations": {
+            "samples": 3200,
+            "overflow_samples": 0,
+            "median_ms": 0.195993,
+            "p95_ms": 0.348033,
+            "p99_ms": 0.459213
+          }
+        }
+      },
+      "repetition": 2,
+      "server": {
+        "command": [
+          "D:\\tcp\\build-release\\queue_server.exe",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "0",
+          "--workers",
+          "4",
+          "--pending-capacity",
+          "2",
+          "--task-capacity",
+          "256",
+          "--timeout-ms",
+          "5000"
+        ],
+        "port": 62754,
+        "exit_code": 0,
+        "shutdown": "requested",
+        "stderr_tail": [
+          "INFO listening port=62754 host=127.0.0.1 workers=4 pending_capacity=2 task_capacity=256 timeout_ms=5000",
+          "INFO stopped busy_rejections=0 busy_write_failures=0 accept_resource_retries=0 accept_setup_failures=0 framing_errors=0 read_timeouts=0 io_failures=0 worker_errors=0"
+        ]
+      },
+      "total_duration_seconds": 0.5781764
+    },
+    {
+      "mode": "persistent",
+      "clients": 12,
+      "initial_admission": {
+        "duration_seconds": 0.5021045,
+        "planned_operations": null,
+        "attempted_operations": 0,
+        "sent_operations": 0,
+        "skipped_operations": null,
+        "completed_operations": 0,
+        "successful_operations": 0,
+        "completed_operations_per_second": 0.0,
+        "successful_operations_per_second": 0.0,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 4,
+          "BUSY": 6,
+          "STATS": 0,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 2,
+        "timeouts_by_stage": {
+          "admission_read": 2
+        },
+        "latency": {
+          "admission_responses": {
+            "samples": 10,
+            "overflow_samples": 0,
+            "median_ms": 349.179651,
+            "p95_ms": 349.179651,
+            "p99_ms": 349.179651
+          },
+          "completed_operations": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "successful_operations": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          }
+        },
+        "connection_attempts": 12
+      },
+      "warmup": {
+        "duration_seconds": 0.3002179,
+        "planned_operations": null,
+        "attempted_operations": 5752,
+        "sent_operations": 5752,
+        "skipped_operations": null,
+        "completed_operations": 5752,
+        "successful_operations": 5752,
+        "completed_operations_per_second": 19159.417209966494,
+        "successful_operations_per_second": 19159.417209966494,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 0,
+          "BUSY": 0,
+          "STATS": 5752,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "completed_operations": {
+            "samples": 5752,
+            "overflow_samples": 0,
+            "median_ms": 0.19215,
+            "p95_ms": 0.341209,
+            "p99_ms": 0.432728
+          },
+          "successful_operations": {
+            "samples": 5752,
+            "overflow_samples": 0,
+            "median_ms": 0.19215,
+            "p95_ms": 0.341209,
+            "p99_ms": 0.432728
+          }
+        }
+      },
+      "measurement": {
+        "duration_seconds": 0.1799982,
+        "planned_operations": 9600,
+        "attempted_operations": 3200,
+        "sent_operations": 3200,
+        "skipped_operations": 6400,
+        "completed_operations": 3200,
+        "successful_operations": 3200,
+        "completed_operations_per_second": 17777.955557333353,
+        "successful_operations_per_second": 17777.955557333353,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 0,
+          "BUSY": 0,
+          "STATS": 3200,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 0,
+            "overflow_samples": 0,
+            "median_ms": null,
+            "p95_ms": null,
+            "p99_ms": null
+          },
+          "completed_operations": {
+            "samples": 3200,
+            "overflow_samples": 0,
+            "median_ms": 0.20391,
+            "p95_ms": 0.354993,
+            "p99_ms": 0.459213
+          },
+          "successful_operations": {
+            "samples": 3200,
+            "overflow_samples": 0,
+            "median_ms": 0.20391,
+            "p95_ms": 0.354993,
+            "p99_ms": 0.459213
+          }
+        }
+      },
+      "repetition": 2,
+      "server": {
+        "command": [
+          "D:\\tcp\\build-release\\queue_server.exe",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "0",
+          "--workers",
+          "4",
+          "--pending-capacity",
+          "2",
+          "--task-capacity",
+          "256",
+          "--timeout-ms",
+          "5000"
+        ],
+        "port": 62759,
+        "exit_code": 0,
+        "shutdown": "requested",
+        "stderr_tail": [
+          "INFO listening port=62759 host=127.0.0.1 workers=4 pending_capacity=2 task_capacity=256 timeout_ms=5000",
+          "INFO stopped busy_rejections=6 busy_write_failures=0 accept_resource_retries=0 accept_setup_failures=0 framing_errors=0 read_timeouts=0 io_failures=2 worker_errors=0"
+        ]
+      },
+      "total_duration_seconds": 1.3336691
+    },
+    {
+      "mode": "churn",
+      "clients": 2,
+      "initial_admission": null,
+      "warmup": {
+        "duration_seconds": 0.3122926,
+        "planned_operations": null,
+        "attempted_operations": 61,
+        "sent_operations": 61,
+        "skipped_operations": null,
+        "completed_operations": 61,
+        "successful_operations": 61,
+        "completed_operations_per_second": 195.3296363730681,
+        "successful_operations_per_second": 195.3296363730681,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 61,
+          "BUSY": 0,
+          "STATS": 61,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 61,
+            "overflow_samples": 0,
+            "median_ms": 12.788541,
+            "p95_ms": 23.164652,
+            "p99_ms": 24.582513
+          },
+          "completed_operations": {
+            "samples": 61,
+            "overflow_samples": 0,
+            "median_ms": 13.305197,
+            "p95_ms": 23.627945,
+            "p99_ms": 25.074163
+          },
+          "successful_operations": {
+            "samples": 61,
+            "overflow_samples": 0,
+            "median_ms": 13.305197,
+            "p95_ms": 23.627945,
+            "p99_ms": 25.074163
+          }
+        }
+      },
+      "measurement": {
+        "duration_seconds": 14.6992422,
+        "planned_operations": 1600,
+        "attempted_operations": 1600,
+        "sent_operations": 1588,
+        "skipped_operations": 0,
+        "completed_operations": 1584,
+        "successful_operations": 1584,
+        "completed_operations_per_second": 107.76065721265549,
+        "successful_operations_per_second": 107.76065721265549,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 1588,
+          "BUSY": 0,
+          "STATS": 1584,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 16,
+        "timeouts_by_stage": {
+          "admission_read": 12,
+          "response_read": 4
+        },
+        "latency": {
+          "admission_responses": {
+            "samples": 1588,
+            "overflow_samples": 0,
+            "median_ms": 11.355862,
+            "p95_ms": 16.218956,
+            "p99_ms": 29.965942
+          },
+          "completed_operations": {
+            "samples": 1584,
+            "overflow_samples": 0,
+            "median_ms": 11.582979,
+            "p95_ms": 16.543335,
+            "p99_ms": 30.56526
+          },
+          "successful_operations": {
+            "samples": 1584,
+            "overflow_samples": 0,
+            "median_ms": 11.582979,
+            "p95_ms": 16.543335,
+            "p99_ms": 30.56526
+          }
+        }
+      },
+      "repetition": 2,
+      "server": {
+        "command": [
+          "D:\\tcp\\build-release\\queue_server.exe",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "0",
+          "--workers",
+          "4",
+          "--pending-capacity",
+          "2",
+          "--task-capacity",
+          "256",
+          "--timeout-ms",
+          "5000"
+        ],
+        "port": 62772,
+        "exit_code": 0,
+        "shutdown": "requested",
+        "stderr_tail": [
+          "INFO listening port=62772 host=127.0.0.1 workers=4 pending_capacity=2 task_capacity=256 timeout_ms=5000",
+          "INFO stopped busy_rejections=0 busy_write_failures=0 accept_resource_retries=0 accept_setup_failures=0 framing_errors=0 read_timeouts=0 io_failures=15 worker_errors=0"
+        ]
+      },
+      "total_duration_seconds": 15.1480054
+    },
+    {
+      "mode": "churn",
+      "clients": 4,
+      "initial_admission": null,
+      "warmup": {
+        "duration_seconds": 0.3152362,
+        "planned_operations": null,
+        "attempted_operations": 234,
+        "sent_operations": 233,
+        "skipped_operations": null,
+        "completed_operations": 233,
+        "successful_operations": 233,
+        "completed_operations_per_second": 739.1283107714152,
+        "successful_operations_per_second": 739.1283107714152,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 233,
+          "BUSY": 1,
+          "STATS": 233,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 234,
+            "overflow_samples": 0,
+            "median_ms": 0.642998,
+            "p95_ms": 14.98381,
+            "p99_ms": 26.087158
+          },
+          "completed_operations": {
+            "samples": 233,
+            "overflow_samples": 0,
+            "median_ms": 0.882691,
+            "p95_ms": 15.589155,
+            "p99_ms": 26.608901
+          },
+          "successful_operations": {
+            "samples": 233,
+            "overflow_samples": 0,
+            "median_ms": 0.882691,
+            "p95_ms": 15.589155,
+            "p99_ms": 26.608901
+          }
+        }
+      },
+      "measurement": {
+        "duration_seconds": 7.8597367,
+        "planned_operations": 3200,
+        "attempted_operations": 3200,
+        "sent_operations": 3200,
+        "skipped_operations": 0,
+        "completed_operations": 3199,
+        "successful_operations": 3199,
+        "completed_operations_per_second": 407.0110898244212,
+        "successful_operations_per_second": 407.0110898244212,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 3200,
+          "BUSY": 0,
+          "STATS": 3199,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 1,
+        "timeouts_by_stage": {
+          "response_read": 1
+        },
+        "latency": {
+          "admission_responses": {
+            "samples": 3200,
+            "overflow_samples": 0,
+            "median_ms": 0.994051,
+            "p95_ms": 20.980942,
+            "p99_ms": 29.378375
+          },
+          "completed_operations": {
+            "samples": 3199,
+            "overflow_samples": 0,
+            "median_ms": 1.211737,
+            "p95_ms": 21.828571,
+            "p99_ms": 36.52831
+          },
+          "successful_operations": {
+            "samples": 3199,
+            "overflow_samples": 0,
+            "median_ms": 1.211737,
+            "p95_ms": 21.828571,
+            "p99_ms": 36.52831
+          }
+        }
+      },
+      "repetition": 2,
+      "server": {
+        "command": [
+          "D:\\tcp\\build-release\\queue_server.exe",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "0",
+          "--workers",
+          "4",
+          "--pending-capacity",
+          "2",
+          "--task-capacity",
+          "256",
+          "--timeout-ms",
+          "5000"
+        ],
+        "port": 23393,
+        "exit_code": 0,
+        "shutdown": "requested",
+        "stderr_tail": [
+          "INFO listening port=23393 host=127.0.0.1 workers=4 pending_capacity=2 task_capacity=256 timeout_ms=5000",
+          "INFO stopped busy_rejections=1 busy_write_failures=0 accept_resource_retries=0 accept_setup_failures=0 framing_errors=0 read_timeouts=0 io_failures=0 worker_errors=0"
+        ]
+      },
+      "total_duration_seconds": 8.2845849
+    },
+    {
+      "mode": "churn",
+      "clients": 12,
+      "initial_admission": null,
+      "warmup": {
+        "duration_seconds": 0.5513769,
+        "planned_operations": null,
+        "attempted_operations": 198,
+        "sent_operations": 113,
+        "skipped_operations": null,
+        "completed_operations": 113,
+        "successful_operations": 113,
+        "completed_operations_per_second": 204.94148376546065,
+        "successful_operations_per_second": 204.94148376546065,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 113,
+          "BUSY": 85,
+          "STATS": 113,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 198,
+            "overflow_samples": 0,
+            "median_ms": 11.133199,
+            "p95_ms": 31.176565,
+            "p99_ms": 329.039786
+          },
+          "completed_operations": {
+            "samples": 113,
+            "overflow_samples": 0,
+            "median_ms": 11.355862,
+            "p95_ms": 322.588026,
+            "p99_ms": 335.620581
+          },
+          "successful_operations": {
+            "samples": 113,
+            "overflow_samples": 0,
+            "median_ms": 11.355862,
+            "p95_ms": 322.588026,
+            "p99_ms": 335.620581
+          }
+        }
+      },
+      "measurement": {
+        "duration_seconds": 15.2755776,
+        "planned_operations": 9600,
+        "attempted_operations": 9600,
+        "sent_operations": 6739,
+        "skipped_operations": 0,
+        "completed_operations": 6739,
+        "successful_operations": 6739,
+        "completed_operations_per_second": 441.1617142385503,
+        "successful_operations_per_second": 441.1617142385503,
+        "tasks_pushed": 0,
+        "tasks_popped": 0,
+        "response_counts": {
+          "READY": 6739,
+          "BUSY": 2861,
+          "STATS": 6739,
+          "PUSHED": 0,
+          "TASK": 0,
+          "EMPTY": 0,
+          "FULL": 0,
+          "BAD_REQUEST": 0,
+          "VERSION": 0,
+          "LINE_TOO_LONG": 0,
+          "TRUNCATED": 0,
+          "TIMEOUT": 0
+        },
+        "error_count": 0,
+        "errors_by_kind": {},
+        "timeout_count": 0,
+        "timeouts_by_stage": {},
+        "latency": {
+          "admission_responses": {
+            "samples": 9600,
+            "overflow_samples": 0,
+            "median_ms": 10.491063,
+            "p95_ms": 29.378375,
+            "p99_ms": 80.655932
+          },
+          "completed_operations": {
+            "samples": 6739,
+            "overflow_samples": 0,
+            "median_ms": 11.582979,
+            "p95_ms": 30.56526,
+            "p99_ms": 122.247472
+          },
+          "successful_operations": {
+            "samples": 6739,
+            "overflow_samples": 0,
+            "median_ms": 11.582979,
+            "p95_ms": 30.56526,
+            "p99_ms": 122.247472
+          }
+        }
+      },
+      "repetition": 2,
+      "server": {
+        "command": [
+          "D:\\tcp\\build-release\\queue_server.exe",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "0",
+          "--workers",
+          "4",
+          "--pending-capacity",
+          "2",
+          "--task-capacity",
+          "256",
+          "--timeout-ms",
+          "5000"
+        ],
+        "port": 26832,
+        "exit_code": 0,
+        "shutdown": "requested",
+        "stderr_tail": [
+          "INFO listening port=26832 host=127.0.0.1 workers=4 pending_capacity=2 task_capacity=256 timeout_ms=5000",
+          "INFO stopped busy_rejections=2946 busy_write_failures=0 accept_resource_retries=0 accept_setup_failures=0 framing_errors=0 read_timeouts=0 io_failures=0 worker_errors=0"
+        ]
+      },
+      "total_duration_seconds": 15.9228914
+    }
+  ]
+}
